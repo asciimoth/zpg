@@ -9,6 +9,8 @@ builds:
       - x86_64-linux
       - x86-linux
       - aarch64-linux
+      - aarch64-macos
+      - x86_64-macos
     flags:
       - -Doptimize=ReleaseSafe
 
